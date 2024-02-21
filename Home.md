@@ -23,11 +23,12 @@ cd calixto-rz-uboot/
 
 >Create default configuration
 ```shell
-make rzg2l_calixto_{SOM}_{DDR}_defconfig O=.out 
+make {CHIP}_calixto_{SOM}_{DDR}_defconfig O=.out 
 ```
 >[!Note]
 >DDR values are 1GB,2GB  
->SOM values are optima,versa 
+>SOM values are optima,versa
+>CHIP values are rzg2l,rzv2l
 
 >finally this will create u-boot.bin in .out folder
 ```shell
