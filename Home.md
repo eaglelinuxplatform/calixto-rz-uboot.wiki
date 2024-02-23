@@ -20,7 +20,10 @@ git clone https://github.com/eaglelinuxplatform/calixto-rz-uboot.git
 ```shell
 cd calixto-rz-uboot/
 ```
-
+> Now checkout the current branch
+```shell
+git checkout v2021.10
+```
 >Create default configuration
 ```shell
 make {CHIP}_calixto_{SOM}_{DDR}_defconfig O=.out 
